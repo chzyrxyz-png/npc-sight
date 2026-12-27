@@ -1,0 +1,6 @@
+{
+	"name": "NpcSight",
+	"tree": {
+		"$path": "src"
+	}
+}
